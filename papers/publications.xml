@@ -2,6 +2,15 @@
 <papers xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
     xsi:noNamespaceSchemaLocation="publications.xsd">
 
+    <paper>
+        <title>Alpha-Beta Pruning via Monadic Continuations</title>
+        <authors><a target="_blank" href="https://martinescardo.github.io/">Martín Escardó</a> and
+            Paulo Oliva</authors>
+        <file_name>https://arxiv.org/abs/2611.32320</file_name>
+        <published>Submitted</published>
+        <year>2026</year>
+        <topic>Artificial intelligence</topic>
+    </paper>
 
     <paper>
         <title>Convergence Rates for the Robbins-Monro Method via a Quantitative Analysis of
